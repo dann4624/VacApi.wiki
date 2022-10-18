@@ -1,9 +1,15 @@
 # JWT-auth
-For JSON Web Token authentication
+Til JSON Web Token authentication
 
 [https://jwt-auth.readthedocs.io/en/develop/laravel-installation/](https://jwt-auth.readthedocs.io/en/develop/laravel-installation/)
 
 # L5-Swagger
-For Swagger API Documentation
+Til Swagger API Dokumentation
 
 [https://github.com/DarkaOnLine/L5-Swagger/wiki/Installation-&-Configuration](https://github.com/DarkaOnLine/L5-Swagger/wiki/Installation-&-Configuration)
+
+Kør terminal kommando:
+
+`php artisan l5-swagger:generate`
+
+For at generere den nyeste swagger fil.

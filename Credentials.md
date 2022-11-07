@@ -14,14 +14,23 @@
 
 **Rolle**: Lager Chef
 
-
-
 ## Nick
 **Email**: nick
 
 **Password**: 1234
 
 **Rolle**: Lager Medarbejder
+
+## API Tokens
+
+### Lager Medarbejder
+**Token**: demo_lager_medarbejder
+
+### Lager Chef
+**Token**: demo_lager_chef
+
+### Administrator
+**Token**: demo_admin
 
 # Zone Controller
 ## Access Point

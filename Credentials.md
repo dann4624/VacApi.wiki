@@ -63,7 +63,7 @@
 
 ## SFTP
 ### Admin Panel
-**Repo**:  https://github.com/dann4624/VacAdmin
+**Repository**:  https://github.com/dann4624/VacAdmin
 
 **Link**: https://vacapi.semeicardia.online/
 
@@ -74,7 +74,7 @@
 **SFTP Password**:  ?CUX-Yvx
 
 ### API
-**Repo**: https://github.com/dann4624/VacApi
+**Repository**: https://github.com/dann4624/VacApi
 
 **Link**: https://vacapi.semeicardia.online/
 

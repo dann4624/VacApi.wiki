@@ -1,7 +1,7 @@
-# Repository Links and Access Links
-**App**:
+# Repository Links
+**App**: https://github.com/Invusius/CoronaMeccaApp
 
-**Zone-Controller**:
+**Zone-Controller**: https://github.com/rasm947f/CoronaMeccaZoneController
 
 **API**: https://github.com/dann4624/VacApi
 

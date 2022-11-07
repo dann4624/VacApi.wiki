@@ -97,7 +97,7 @@
 ### Website
 **Link**: https://coolcorona.semeicardia.online/
 
-**SFTP Host**: https://coolcorona.semeicardia.online/
+**SFTP Host**:coolcorona.semeicardia.online
 
 **SFTP User**: dh_xk526x
 

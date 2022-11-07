@@ -31,3 +31,12 @@
 **Email**: notifications@coronamecca.semeicardia.online
 
 **Password**: Pass.1357
+
+## Database
+**Host**: vac.semeicardia.online
+
+**Database**:  vacdb
+
+**User**: vac_user
+
+**Password**: Pass.1234

@@ -40,3 +40,26 @@
 **User**: vac_user
 
 **Password**: Pass.1234
+
+## SFTP
+### Admin Panel
+**Repo**:  https://github.com/dann4624/VacAdmin
+
+**Link**: https://vacapi.semeicardia.online/
+
+**SFTP Host**: vacadmin.semeicardia.online
+
+**SFTP User**: dh_fk4h4t
+
+**SFTP Pass**:  ?CUX-Yvx
+
+### API
+**Repo**: https://github.com/dann4624/VacApi
+
+**Link**: https://vacapi.semeicardia.online/
+
+**SFTP Host**: vacapi.semeicardia.online
+
+**SFTP User**: dh_svgawd
+
+**SFTP Password**:  5CKGUdYt

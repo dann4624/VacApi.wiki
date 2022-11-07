@@ -1,27 +1,33 @@
 # System Brugere
 ## Danny
-email: dann4624@edu.sde.dk
+**Email**: dann4624@edu.sde.dk
 
-password: Pass.1234
+**Password**: Pass.1234
 
-rolle: Administrator
+**Rolle**: Administrator
 
 
 ## Rasmus
-email: rasm947f@edu.sde.dk
+**Email**: rasm947f@edu.sde.dk
 
-password: Pass.1234
+**Password**: Pass.1234
 
-rolle: Lager Chef
+**Rolle**: Lager Chef
 
 
 
 ## Nick
-email: nick
+**Email**: nick
 
-password: 1234
+**Password**: 1234
 
-rolle: Lager Medarbejder
+**Rolle**: Lager Medarbejder
 
 
 # Andre Brugere
+## Mail
+**Adgang**: https://webmail.dreamhost.com/ ( https://mailboxes.dreamhost.com/ )
+
+**Email**: notifications@coronamecca.semeicardia.online
+
+**Password**: Pass.1357

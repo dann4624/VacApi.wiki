@@ -23,6 +23,21 @@
 
 **Rolle**: Lager Medarbejder
 
+# Zone Controller
+## Access Point
+**Netværk**: CoronaMecca
+
+**Password**: ckebab1234 
+
+## Mosquitto
+**Username**: client
+**Password**: pass
+
+## Raspberry PI
+**Hostname**: CoronaMeccaServer(.local)
+**Username**: Broker
+**Password**: MeccaBrokerC0r0na
+
 
 # Andre Brugere
 ## Mail
@@ -63,19 +78,3 @@
 **SFTP User**: dh_svgawd
 
 **SFTP Password**:  5CKGUdYt
-
-
-# Zone Controller
-## Access Point
-**Netværk**: CoronaMecca
-
-**Password**: ckebab1234 
-
-## Mosquitto
-**Username**: client
-**Password**: pass
-
-## Raspberry PI
-**Hostname**: CoronaMeccaServer(.local)
-**Username**: Broker
-**Password**: MeccaBrokerC0r0na

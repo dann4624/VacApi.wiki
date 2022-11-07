@@ -63,3 +63,7 @@
 **SFTP User**: dh_svgawd
 
 **SFTP Password**:  5CKGUdYt
+
+### Access Point
+**Netværk**: CoronaMecca
+**Password**: ckebab1234 

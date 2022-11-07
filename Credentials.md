@@ -48,6 +48,8 @@
 **Password**: Pass.1357
 
 ## Database
+**phpMyAdmin**: [https://east1-phpmyadmin.dreamhost.com/signon.php?pma_servername=vac.semeicardia.online](https://east1-phpmyadmin.dreamhost.com/signon.php?pma_servername=vac.semeicardia.online)
+
 **Host**: vac.semeicardia.online
 
 **Database**:  vacdb

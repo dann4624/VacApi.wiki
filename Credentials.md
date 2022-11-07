@@ -55,7 +55,7 @@
 ## Mail
 **Adgang**: https://webmail.dreamhost.com/ ( https://mailboxes.dreamhost.com/ )
 
-**Email**: notifications@coronamecca.semeicardia.online
+**Email**: notifications@coolcorona.semeicardia.online
 
 **Password**: Pass.1357
 

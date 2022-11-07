@@ -71,7 +71,7 @@
 
 **SFTP User**: dh_fk4h4t
 
-**SFTP Pass**:  ?CUX-Yvx
+**SFTP Password**:  ?CUX-Yvx
 
 ### API
 **Repo**: https://github.com/dann4624/VacApi

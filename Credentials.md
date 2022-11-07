@@ -66,4 +66,5 @@
 
 # Access Point
 **Netværk**: CoronaMecca
+
 **Password**: ckebab1234 

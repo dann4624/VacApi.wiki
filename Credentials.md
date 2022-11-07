@@ -92,3 +92,16 @@
 **SFTP User**: dh_svgawd
 
 **SFTP Password**:  5CKGUdYt
+
+
+### Website
+**Link**: https://coolcorona.semeicardia.online/
+
+**SFTP Host**: [vacapi.semeicardia.online](https://coolcorona.semeicardia.online/)
+
+**SFTP User**: dh_xk526x
+
+**SFTP Password**:  Pass.1234
+
+
+dh_xk526x

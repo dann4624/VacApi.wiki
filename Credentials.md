@@ -31,11 +31,14 @@
 
 ## Mosquitto
 **Username**: client
+
 **Password**: pass
 
 ## Raspberry PI
 **Hostname**: CoronaMeccaServer(.local)
+
 **Username**: Broker
+
 **Password**: MeccaBrokerC0r0na
 
 

@@ -7,6 +7,7 @@ Til JSON Web Token authentication
 
 # L5-Swagger
 Til Swagger API Dokumentation
+
 **Installation**: composer require tymon/jwt-auth
 
 **Dokumentation**: [https://github.com/DarkaOnLine/L5-Swagger/wiki/Installation-&-Configuration](https://github.com/DarkaOnLine/L5-Swagger/wiki/Installation-&-Configuration)

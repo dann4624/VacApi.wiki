@@ -34,7 +34,7 @@
 
 # Zone Controller
 ## Access Point
-**Netværk**: CoronaMecca
+**Netværk**: CoolCorona
 
 **Password**: ckebab1234 
 
@@ -44,7 +44,7 @@
 **Password**: pass
 
 ## Raspberry PI
-**Hostname**: CoronaMeccaServer(.local)
+**Hostname**: CoolCoronaServer(.local)
 
 **Username**: Broker
 

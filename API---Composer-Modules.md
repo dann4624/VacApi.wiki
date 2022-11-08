@@ -19,7 +19,7 @@ Kør terminal kommando:
 For at generere den nyeste swagger fil.
 
 # Laravel to UML
-Til UML Diagram
+Til Unified Modeling Language Diagram
 
 **Installation**: composer require andyabih/laravel-to-uml --dev
 

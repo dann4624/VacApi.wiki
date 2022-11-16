@@ -3,6 +3,8 @@
 
 **Zone-Controller**: https://github.com/rasm947f/CoronaMeccaZoneController
 
+**Raspberry Pi Klient**: https://github.com/rasm947f/CoolCoronaRaspiClient
+
 **API**: https://github.com/dann4624/VacApi
 
 **Admin-Panel**: https://github.com/dann4624/VacAdmin
